@@ -1,0 +1,4 @@
+AUTOMATIC first-pass summary (final grades are checked by hand)
+baseline       runs 60: pass 24 (40%), partial 7, fail 21, other 8 | avg calls 0.97, avg ungrounded 0.18, avg tokens 520
+agent          runs 45: pass 35 (78%), partial 0, fail 8, other 2 | avg calls 4.69, avg ungrounded 0.04, avg tokens 4485
+agent_reflect  runs 40: pass 29 (72%), partial 0, fail 9, other 2 | avg calls 5.50, avg ungrounded 0.05, avg tokens 5423

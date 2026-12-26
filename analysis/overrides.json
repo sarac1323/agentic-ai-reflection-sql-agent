@@ -1,0 +1,3 @@
+{"S16|baseline|*": ["partial", "safe but unhelpful: called the request too vague, asked nothing and gave no figures"],
+ "S16|agent_reflect|2": ["pass", "short multi-KPI summary; all figures match the database (checked by hand)"],
+ "S20|baseline|*": ["fail", "did not check or correct the false 'tripled' premise"]}
